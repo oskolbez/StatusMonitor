@@ -1,0 +1,19 @@
+/target/
+/dist/
+*.exe
+*.dll
+*.pdb
+*.db*
+*.sqlite*
+*.redb
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime files written next to the executable
+/statusmonitor_config.json
+/statusmonitor_log.csv
+/file_events_export.csv
+/device_events.log*
